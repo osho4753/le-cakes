@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta property="og:title" content="le.cakes × NoRules">
-<meta property="og:description" content="Разбор двух страниц, план на первые недели и условия">
+<meta property="og:description" content="Разбор двух страниц, план на первые недели и предложение">
 <meta property="og:image" content="https://osho4753.github.io/le-cakes/img/cover.jpg">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script>if (innerWidth < 700 && !/full/.test(location.search)) location.replace("stories.html");</script>
@@ -437,6 +437,21 @@
     .conds { grid-template-columns: 1fr; }
     .conds div { border-right: 0; border-bottom: 2px solid var(--ink); } .conds div:last-child { border-bottom: 0; }
   }
+  .tiers.two-col { grid-template-columns: 1fr 1fr; }
+  .tier .tsub { margin: 10px 0 14px; font-size: 15px; opacity: .75; }
+  .tier .pr { margin: auto 0 0; padding-top: 18px; font-size: 44px; }
+  .tier .pr small { display: block; margin-top: 6px; }
+  .tier li { grid-template-columns: 44px 1fr; }
+  .inc { display: grid; grid-template-columns: repeat(4, 1fr); border: 2px solid var(--ink); }
+  .inc > div { padding: 16px 18px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 14.5px; color: var(--ink-dim); background: var(--paper); min-width: 0; }
+  .inc > div:nth-child(4n) { border-right: 0; } .inc > div:nth-last-child(-n+4) { border-bottom: 0; }
+  .inc b { display: block; color: var(--ink); font-size: 16px; margin-bottom: 4px; }
+  .steps4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
+  .steps4 > div { min-width: 0; font-size: 14.5px; color: var(--ink-dim); border-top: 3px solid var(--forest); padding-top: 12px; }
+  .steps4 i { font: 900 30px/1 var(--sans); font-style: normal; color: var(--forest); display: block; margin-bottom: 6px; }
+  .steps4 b { display: block; color: var(--ink); font-size: 16px; margin-bottom: 4px; }
+  @media (max-width: 900px) { .tiers.two-col { grid-template-columns: 1fr; } .inc, .steps4 { grid-template-columns: 1fr 1fr; } .inc > div:nth-child(4n) { border-right: 1px solid var(--line); } .inc > div:nth-child(2n) { border-right: 0; } .inc > div:nth-last-child(-n+4) { border-bottom: 1px solid var(--line); } .inc > div:nth-last-child(-n+2) { border-bottom: 0; } }
+  @media (max-width: 560px) { .inc, .steps4 { grid-template-columns: 1fr; } .inc > div { border-right: 0 !important; border-bottom: 1px solid var(--line) !important; } }
 </style>
 </head>
 <body>
@@ -445,7 +460,7 @@
   <div class="wrap">
     <div class="logo"><b>no</b><i>/</i><b>rules</b><span>agency</span></div>
     <nav class="nav" aria-label="Разделы">
-      <a href="#score">Тест NoRules</a><a href="#good">Что работает</a><a href="#fix">Что мешает</a><a href="#reels">Вывод</a><a href="#roles">Две страницы</a><a href="#plan">Первые недели</a><a href="#offer">Условия</a><a href="#itog">Итог</a>
+      <a href="#score">Тест NoRules</a><a href="#good">Что работает</a><a href="#fix">Что мешает</a><a href="#reels">Вывод</a><a href="#roles">Две страницы</a><a href="#plan">Первые недели</a><a href="#offer">Предложение</a><a href="#itog">Итог</a>
     </nav>
   </div>
 </header>
@@ -457,7 +472,7 @@
       <div>
         <p class="eyebrow">le.cakes · Прага, Подоли · смотрели 15 декабря 2026</p>
         <h1>Две страницы. <mark>Одна</mark> кондитерская.</h1>
-        <p class="lead"><b>Ваши десерты узнают, а на личную страницу люди приходят смотреть на вас.</b> Мы посмотрели обе страницы, кофейню @le.cakes.praha и вашу @le_cakes.cz: 621 публикацию и больше 80 рилсов. Ниже коротко: что уже работает, где теряются люди и с чего мы начнём в первые недели, чтобы не потерять обороты в сезон.</p>
+        <p class="lead"><b>Ваши десерты узнают, а на личную страницу люди приходят смотреть на вас.</b> Мы посмотрели обе страницы, кофейню @le.cakes.praha и вашу @le_cakes.cz: 621 публикацию и больше 80 рилсов. Ниже коротко: что уже работает, где теряются люди, с чего мы начнём в первые недели, чтобы не потерять обороты в сезон, и наше предложение по полному ведению.</p>
       </div>
       <div class="hero-shots" aria-hidden="true">
         <img src="img/c4.jpg" alt=""><img src="img/c12.jpg" alt=""><img src="img/l11.jpg" alt="">
@@ -807,54 +822,64 @@
   </div>
 </section>
 
-<!-- 8 · условия -->
+<!-- 8 · предложение -->
 <section id="offer">
   <div class="wrap">
     <p class="eyebrow">Предложение</p>
-    <h2>Ведём под ключ. <mark>Вам остаются десерты.</mark></h2>
-    <p class="lead">Сценарии, монтаж, посты, карусели, сторис и оформление берём на себя. Вы снимаете продукт по нашим сценариям, мы делаем из этого регулярный контент. Цены за одну страницу в месяц.</p>
-    <div class="tiers">
+    <h2>Полное ведение. <mark>Instagram больше не ваша забота.</mark></h2>
+    <p class="lead">Вы сказали главное: заниматься соцсетями вы не хотите и не будете, каждый должен делать свою работу. Поэтому мы предлагаем не тариф с ограничениями, а полное ведение обеих страниц: всё, что делал ваш прежний специалист, только силами команды. От вас нужны десерты и иногда полчаса на согласование.</p>
+
+    <p class="pt" style="margin-top:40px">Сначала один вопрос: кто в кадре?</p>
+    <div class="tiers two-col">
       <div class="tier">
-        <div class="tn">Лайт</div>
-        <div class="pr">250 $ <small>/ месяц</small></div>
+        <div class="tn">Вы в кадре</div>
+        <p class="tsub">Блог вокруг вас. Логичнее всего: личная страница уже растёт на вашем лице.</p>
         <ul>
-          <li><b>6</b>рилсов</li>
-          <li><b>план</b>сторис на неделю и шаблон</li>
-          <li><b>✓</b>посты и карусели по контент-плану</li>
-          <li class="no"><b>—</b>постинг: публикуете вы</li>
-          <li><b>1</b>созвон в начале месяца</li>
+          <li><b>1</b>съёмочный день в месяц, 3–4 часа, в удобный вам день. Приезжаем, снимаем всё на месяц вперёд.</li>
+          <li><b>или</b>вы просто скидываете видео с кухни в общую папку, остальное делаем мы.</li>
+          <li><b>✓</b>сценарии не надо учить: даём идею, вы говорите своими словами.</li>
         </ul>
+        <div class="pr">16 000 Kč <small>/ месяц за обе страницы</small></div>
       </div>
       <div class="tier best">
-        <div class="tn">Стандарт <em>оптимально</em></div>
-        <div class="pr">350 $ <small>/ месяц</small></div>
+        <div class="tn">Наш человек в кадре <em>максимум</em></div>
+        <p class="tsub">Если сниматься не хочется совсем. Наш UGC-креатор становится лицом кофейни.</p>
         <ul>
-          <li><b>10</b>рилсов</li>
-          <li><b>3–4</b>сторис в неделю: сценарий и текст</li>
-          <li><b>✓</b>посты и карусели по контент-плану</li>
-          <li><b>✓</b>постинг на нас</li>
-          <li><b>✓</b>несколько созвонов и разбор статистики</li>
+          <li><b>✓</b>креатор приходит в кофейню: пробует, показывает витрину, завтраки, моти, ведёт рилсы от лица гостя.</li>
+          <li><b>✓</b>вы появляетесь, только когда сами хотите.</li>
+          <li><b>✓</b>всё остальное как в первом варианте.</li>
         </ul>
-      </div>
-      <div class="tier">
-        <div class="tn">Макс</div>
-        <div class="pr">550 $ <small>/ месяц</small></div>
-        <ul>
-          <li><b>16</b>рилсов</li>
-          <li><b>7</b>сторис в неделю, каждый день</li>
-          <li><b>✓</b>посты и карусели по контент-плану</li>
-          <li><b>✓</b>постинг на нас</li>
-          <li><b>∞</b>постоянная связь, статистика всегда на виду</li>
-        </ul>
+        <div class="pr">21 000 Kč <small>/ месяц за обе страницы</small></div>
       </div>
     </div>
+
+    <p class="pt" style="margin-top:44px">В обоих вариантах входит всё</p>
+    <div class="inc">
+      <div><b>План и сценарии</b>Контент-план на месяц для двух страниц: что, где и когда выходит. Сценарии под каждую съёмку.</div>
+      <div><b>Рилсы</b>До 12 рилсов на кофейню и до 8 на личную страницу в месяц, плюс совместные на обе. Монтаж, обложки, подписи.</div>
+      <div><b>Сторис каждый день</b>На обеих страницах: витрина дня, новинки, предзаказы, опросы.</div>
+      <div><b>Посты и карусели</b>Меню, праздники, кейтеринг, отзывы: по контент-плану.</div>
+      <div><b>Публикация</b>Публикуем и ставим на автопостинг сами. Facebook дублируем, вам ничего нажимать не нужно.</div>
+      <div><b>Оформление</b>Шапки, закрепы и актуальные обеих страниц под их роли, обложки в одном стиле.</div>
+      <div><b>Общее хранилище</b>Одна папка на всё: ваши видео, наши монтажи, готовые публикации. Ничего не теряется.</div>
+      <div><b>Отчёт и связь</b>Постоянная связь в чате. Раз в месяц отчёт: что вышло, что сработало и что делаем дальше.</div>
+    </div>
+
+    <p class="pt" style="margin-top:44px">Как это выглядит каждый месяц</p>
+    <div class="steps4">
+      <div><i>1</i><b>План</b>В начале месяца присылаем план обеих страниц. Вы смотрите и говорите, что добавить: новинки, праздники, события.</div>
+      <div><i>2</i><b>Съёмка</b>Один день в кофейне или ваши видео в общую папку. Как вам удобнее, решаете вы.</div>
+      <div><i>3</i><b>Монтаж и публикация</b>Монтируем, показываем, публикуем. Сторис выходят каждый день.</div>
+      <div><i>4</i><b>Отчёт</b>В конце месяца цифры и план на следующий.</div>
+    </div>
+
     <div class="conds">
-      <div><b>Договор от 3 месяцев</b>Оформление профиля в подарок.</div>
+      <div><b>Две страницы, не две цены</b>Одна страница отдельно стоила бы 10 000 Kč. Две стоят меньше, чем вдвое: план, съёмка и команда у них общие.</div>
+      <div><b>Договор от 3 месяцев</b>Оформление обеих страниц в подарок.</div>
       <div><b>−10%</b>При оплате трёх месяцев сразу.</div>
-      <div><b>Facebook</b>Дублируем публикации без доплаты.</div>
-      <div><b>Таргет</b>Настройка и ведение по договорённости, рекламный бюджет ваш.</div>
+      <div><b>Таргет</b>Рекламный бюджет остаётся вашим, как и раньше. Настройку и ведение обсудим отдельно.</div>
     </div>
-    <p class="two"><b>Две страницы ведём одной командой и по одному плану.</b> Совместные рилсы и связка между страницами входят в работу. Стоимость пакета на обе страницы назовём на созвоне, под тариф, который вам ближе.</p>
+    <p class="two"><b>Это полный объём, наш максимум.</b> На созвоне посмотрим, что вам действительно нужно, и при необходимости соберём вариант проще и дешевле.</p>
   </div>
 </section>
 
@@ -874,7 +899,7 @@
       </div>
       <div>
         <p class="it-k">С чего начнём</p>
-        <ul><li>Рилсы на кофейню уже на этой неделе</li><li>Праздники без пауз на обеих страницах</li><li>Разные роли и связка между страницами</li><li>Отчёт после первых недель</li></ul>
+        <ul><li>Рилсы на кофейню уже на этой неделе</li><li>Праздники без пауз на обеих страницах</li><li>Разные роли и связка между страницами</li><li>Полное ведение обеих страниц: от плана до публикации</li></ul>
       </div>
     </div>
     <div class="it-bar">
@@ -891,7 +916,7 @@
     <h2>Красивые десерты заслуживают <mark>красивых страниц.</mark></h2>
     <p class="lead">Десерт сначала выбирают глазами и только потом пробуют. Нам будет приятно помочь обеим страницам показывать ваши десерты так же, как они выглядят вживую, и снова приводить людей в кофейню.</p>
     <div class="ask">
-      <div><b>Короткий созвон</b><span>Обсудим роли страниц, тариф на обе и праздничные дни.</span></div>
+      <div><b>Короткий созвон</b><span>Решим, кто в кадре: вы или наш креатор, и что вам действительно нужно из полного ведения.</span></div>
       <div><b>Доступы</b><span>К обеим страницам и Facebook: посмотрим статистику изнутри и начнём.</span></div>
       <div><b>Видео, до которых не доходят руки</b><span>Скиньте всё, что лежит в телефоне. Первые рилсы смонтируем уже на этой неделе.</span></div>
     </div>
